@@ -3,5 +3,5 @@
 ### Here's Your Daily Cat Picture:
 (I am not responsible for the content below)
 <!-- START_CAT_PICTURE -->
-![Daily Cat](https://cdn2.thecatapi.com/images/di7.jpg)
+![Daily Cat](https://cdn2.thecatapi.com/images/49v.gif)
 <!-- END_CAT_PICTURE -->
